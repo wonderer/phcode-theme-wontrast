@@ -1,10 +1,10 @@
 {
     "title": "phcode-theme-wontrast",
-    "name": "github-<owner>-<repo>",
-    "description": "A sample dark theme.",
+    "name": "github-wonderer-phcode-theme-wontrast",
+    "description": "A crative contrst theme.",
     "version": "0.0.1",
     "license": "MIT",
-    "author": "your name (https://github.com/<your github id>)",
+    "author": "wonderer",
     "homepage": "<project web page url or this github repo url if no website available>",
     "engines": {
         "brackets": ">=2.0.0"
