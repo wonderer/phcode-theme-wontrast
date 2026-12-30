@@ -5,7 +5,7 @@
     "version": "0.0.1",
     "license": "MIT",
     "author": "wonderer",
-    "homepage": "<project web page url or this github repo url if no website available>",
+    "homepage": "https://github.com/wonderer/phcode-theme-wontrast",
     "engines": {
         "brackets": ">=2.0.0"
     },
