@@ -1,6 +1,7 @@
 # Theme Wontrast (high contrast PHCode Theme)
 
-This is a High Contrast Theme. Following the Original Theme Template:
+This is a High Contrast Theme. 
+Following the Original Theme Template:
 
 Quick start and create a new theme by using this template. Follow the below 4 steps:
 
